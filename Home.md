@@ -8,7 +8,7 @@
 <img src="https://github.com/52Ten/52Place/assets/71061884/b5ef39b6-d76f-4c92-93ed-364c80617a14" width="200" height="200">
 
 ### 구성원
-- 김건주 [🔗GitHub 바로가기](https://github.com/KIMGEUNDU)
-- 윤진 [🔗GitHub 바로가기](https://github.com/jin62413)
-- 이예나 [🔗GitHub 바로가기](https://github.com/o0orang)
-- 정지영 [🔗GitHub 바로가기](https://github.com/lagom6061)
+|<img src="https://github.com/52Ten/52Place/assets/71061884/78d032ac-03df-4930-8a92-f295e3dd8203" width="200" height="200">|<img src="https://github.com/52Ten/52Place/assets/71061884/e48fec45-5f55-41f7-82ae-2e54176ccf0f" width="200" height="200">|<img src="https://github.com/52Ten/52Place/assets/71061884/654da33a-d704-4f57-8bb1-10db69b9487a" width="200" height="200">|<img src="https://github.com/52Ten/52Place/assets/71061884/b4e47a20-11a5-4c19-9922-5561ddd633e9" width="200" height="200">|
+|---|---|---|---|
+|김건주|윤진|이예나|정지영|
+|[🔗GitHub 바로가기](https://github.com/KIMGEUNDU)|[🔗GitHub 바로가기](https://github.com/jin62413)|[🔗GitHub 바로가기](https://github.com/o0orang)|[🔗GitHub 바로가기](https://github.com/lagom6061)|
