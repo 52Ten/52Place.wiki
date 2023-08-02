@@ -3,8 +3,6 @@
 
 # 🥒 환영합니다. 저희는 52는 10이조입니다!
 
----
-
 <img src="https://github.com/52Ten/52Place/assets/71061884/b5ef39b6-d76f-4c92-93ed-364c80617a14" width="200" height="200">
 
 ### 구성원
