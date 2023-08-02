@@ -4,8 +4,8 @@
 # 🥒 환영합니다. 저희는 52는 10이조입니다! 🥒
 
 <img src="https://github.com/52Ten/52Place/assets/71061884/b5ef39b6-d76f-4c92-93ed-364c80617a14" width="200" height="200">
-<img src="https://github.com/52Ten/52Place/assets/71061884/44d3dcc0-b5d7-4a3d-a57c-3fb169ed8d41" width="170" height="200">
 <img src="https://github.com/52Ten/52Place/assets/71061884/b5546ab6-9e53-480e-9cc6-a581e54a25b7" width="170" height="200">
+<img src="https://github.com/52Ten/52Place/assets/71061884/44d3dcc0-b5d7-4a3d-a57c-3fb169ed8d41" width="170" height="200">
 
 > 네이버 마이플레이스를 우리만의 오이플레이스로
 
