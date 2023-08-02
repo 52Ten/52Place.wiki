@@ -117,7 +117,7 @@ module.exports = {
 ```
 
 ## 4. 네이밍 규칙
-** 4.1  html 은 BEM Pattern** 
+**4.1  html 은 BEM Pattern**
 [🔗참고](https://github.com/ssafy-tech-concert/ssafy-tech-concert/blob/master/Front-end/BEM.md#3)
 - 앞부분은 camelCase 가능, 뒷부분은 소문자로 작성
 ```html
