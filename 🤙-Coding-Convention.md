@@ -117,7 +117,8 @@ module.exports = {
 ```
 
 ## 4. 네이밍 규칙
-** 4.1  html 은 BEM Pattern** [🔗참고](https://github.com/ssafy-tech-concert/ssafy-tech-concert/blob/master/Front-end/BEM.md#3)
+** 4.1  html 은 BEM Pattern** 
+[🔗참고](https://github.com/ssafy-tech-concert/ssafy-tech-concert/blob/master/Front-end/BEM.md#3)
 - 앞부분은 camelCase 가능, 뒷부분은 소문자로 작성
 ```html
 /* 잘못된 예시 */
@@ -164,16 +165,15 @@ let newDateChecked
 
 ## 6. 파일 경로
 ```bash
-├── pages
-│   └── index.html
-├── assets
-│   ├── favicon
-│   ├── icons
-│   └── images
-└── js
-    ├── favicon
-    ├── icons
-    └── images
+├── 📂pages
+│   └── 📄index.html
+├── 📂assets
+│   ├── 📁favicon
+│   ├── 📁icons
+│   └── 📁images
+└── 📂js
+    ├── 📁common
+    └── 📄main.js
 ``` 
 ✔ pages - 메인 페이지를 제외한 나머지 페이지들<br>
 ✔ favicon - 파비콘 이미지<br>
