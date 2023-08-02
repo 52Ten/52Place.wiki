@@ -117,7 +117,7 @@ module.exports = {
 ```
 
 ## 4. 네이밍 규칙
-**4.1  html 은 BEM Pattern**
+**4.1 html 은 BEM Pattern**
 [🔗참고](https://github.com/ssafy-tech-concert/ssafy-tech-concert/blob/master/Front-end/BEM.md#3)
 - 앞부분은 camelCase 가능, 뒷부분은 소문자로 작성
 ```html
@@ -132,7 +132,7 @@ a__nav
 .photo__figcaption
 ```
 
-** 4.2 tailwind 는 camelCase
+**4.2 tailwind 는 camelCase**
 ```css
 profileBg: '#243826'
 contentSecondary: '6B6B6B'
@@ -142,7 +142,7 @@ contentSecondary: '6B6B6B'
 }
 ```
 
-** 4.3 Javascript 함수명은 camelCase
+**4.3 Javascript 함수명은 camelCase**
 - 함수명이 길어지더라도 명시적으로 작성하기
 - event함수의 이름은 handle로 시작하기
 - gettter 역할의 이름은 get으로 시작, setter 역할의 이름은 set으로 시작
