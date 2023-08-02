@@ -163,7 +163,81 @@ let newDateChecked
 ```
 
 ## 6. 파일 경로
-**6.1 html 경로**
- ✔ pages - 메인페이지를 제외한 나머지 페이지들
-**6.2 image 경로**
-**6.3 JavaScript 경로**
+```bash
+├── pages
+│   └── index.html
+├── assets
+│   ├── favicon
+│   ├── icons
+│   └── images
+└── js
+    ├── favicon
+    ├── icons
+    └── images
+``` 
+✔ pages - 메인 페이지를 제외한 나머지 페이지들<br>
+✔ favicon - 파비콘 이미지<br>
+✔ icons - 피그마에서 가져온 icon 이미지<br>
+✔ images - 리뷰사진, 블로그사진 등 이미지<br>
+✔ common - 메인페이지를 제외한 나머지 페이지들에 대한 js 파일<br>
+
+- 이미지 이름은 전부 다 소문자로 적기
+- `active` 이미지는 어떤 `active` 이미지인지 명시하기 `ex) photoactive==true`
+- 특정 이미지를 제외한 나머지는 `.png`로 확장자 맞추기
+
+## 7. 줄임말 허용 범위
+- `btn`, `img`, `nav`, `bg`는 줄임말 허용
+- `list`는 명시적으로 작성
+
+## 8. 줄바꿈 설정
+- 같은 분류끼리 묶어서 줄바꿈 하기
+```js
+function userData(){
+ const user1 = '123'
+ const user2 = '456'
+
+ let pas = '123'
+ let pas = '123'
+
+ if(user === '123'){
+   console.log(user)
+ }
+}
+```
+
+## 9. 그 외 규칙
+**9.1 HTML**
+- `img` 태그의 `alt`(대체텍스트) 필수 작성
+- 문법검사 필수
+- 웹 접근성 준수하기
+
+**9.2 css**
+- 5가지 이상의 `tailwind class`명 추가시 `apply` 활용
+- 단위는 `px` 사용
+- 소수점없이 정수값으로 사용
+- font-family는 Pretendard 사용
+```css
+body {
+ font-family:
+  Pretendard,
+  -apple-system,
+  BlinkMacSystemFont,
+  system-ui,
+  Roboto,
+  'Helvetica Neue',
+  'Segoe UI',
+  'Apple SD Gothic Neo',
+  'Noto Sans KR',
+  'Malgun Gothic',
+  'Apple Color Emoji',
+  'Segoe UI Emoji',
+  'Segoe UI Symbol',
+  sans-serif;
+}
+```
+
+**9.3 JavaScript**
+- 동등연산자(==) 대신 일치연산자(===) 사용
+
+**9.4 기타사항**
+- 개인 주석 `//` , 의논이 필요한 경우의 주석 `/**/`
